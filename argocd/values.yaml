@@ -845,7 +845,7 @@ redis:
   kubeVersion: ""
   kubectl:
     command:
-    - /opt/bitnamilegacy/scripts/kubectl-scripts/update-master-label.sh
+    - /opt/bitnami/scripts/kubectl-scripts/update-master-label.sh
     containerSecurityContext:
       allowPrivilegeEscalation: false
       capabilities:
