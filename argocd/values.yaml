@@ -393,7 +393,7 @@ dex:
     pullPolicy: IfNotPresent
     pullSecrets: []
     registry: docker.io
-    repository: bitnami/dex
+    repository: bitnami-legacy/dex
     tag: 2.43.1-debian-12-r8
   initContainers: []
   lifecycleHooks: {}
@@ -532,7 +532,7 @@ image:
   pullPolicy: IfNotPresent
   pullSecrets: []
   registry: docker.io
-  repository: bitnami/argo-cd
+  repository: bitnami-legacy/argo-cd
   tag: 3.1.1-debian-12-r0
 kubeVersion: ""
 nameOverride: ""
@@ -840,7 +840,7 @@ redis:
     pullPolicy: IfNotPresent
     pullSecrets: []
     registry: docker.io
-    repository: bitnami/redis
+    repository: bitnami-legacy/redis
     tag: 8.2.1-debian-12-r0
   kubeVersion: ""
   kubectl:
@@ -864,7 +864,7 @@ redis:
       pullPolicy: IfNotPresent
       pullSecrets: []
       registry: docker.io
-      repository: bitnami/kubectl
+      repository: bitnami-legacy/kubectl
       tag: 1.33.4-debian-12-r0
     resources:
       limits: {}
@@ -1040,7 +1040,7 @@ redis:
       pullPolicy: IfNotPresent
       pullSecrets: []
       registry: docker.io
-      repository: bitnami/redis-exporter
+      repository: bitnami-legacy/redis-exporter
       tag: 1.76.0-debian-12-r0
     livenessProbe:
       enabled: true
@@ -1349,7 +1349,7 @@ redis:
       pullPolicy: IfNotPresent
       pullSecrets: []
       registry: docker.io
-      repository: bitnami/redis-sentinel
+      repository: bitnami-legacy/redis-sentinel
       tag: 8.2.1-debian-12-r0
     lifecycleHooks: {}
     livenessProbe:
@@ -1452,7 +1452,7 @@ redis:
       pullPolicy: IfNotPresent
       pullSecrets: []
       registry: docker.io
-      repository: bitnami/os-shell
+      repository: bitnami-legacy/os-shell
       tag: 12-debian-12-r51
     mountHostSys: false
     resources: {}
@@ -1484,7 +1484,7 @@ redis:
       pullPolicy: IfNotPresent
       pullSecrets: []
       registry: docker.io
-      repository: bitnami/os-shell
+      repository: bitnami-legacy/os-shell
       tag: 12-debian-12-r51
     resources: {}
     resourcesPreset: nano
@@ -1859,7 +1859,7 @@ volumePermissions:
     pullPolicy: IfNotPresent
     pullSecrets: []
     registry: docker.io
-    repository: bitnami/os-shell
+    repository: bitnami-legacy/os-shell
     tag: 12-debian-12-r51
   resources: {}
   resourcesPreset: nano
