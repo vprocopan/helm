@@ -1,0 +1,5 @@
+  api:
+    adminAccount:
+      passwordHash: "$2y$10$Y8DQncDb72v7g8brxoNDv.gRaq4ncDldcjB6iXAYyhoRNC3BTlbAC"
+      tokenSigningKey: "C6XC8OlcPJFKCfXw4ZycIU2Mp5VUWRel"
+      tokenTTL: 24h
