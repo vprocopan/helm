@@ -157,7 +157,7 @@ common:
     imagePullSecrets: []
     imageRegistry: ""
     security:
-      allowInsecureImages: false
+      allowInsecureImages: true
 commonAnnotations: {}
 commonLabels: {}
 config:
@@ -525,7 +525,7 @@ global:
   imagePullSecrets: []
   imageRegistry: ""
   security:
-    allowInsecureImages: false
+    allowInsecureImages: true
 image:
   debug: false
   digest: ""
@@ -802,7 +802,7 @@ redis:
       redis:
         password: ""
       security:
-        allowInsecureImages: false
+        allowInsecureImages: true
       storageClass: ""
   commonAnnotations: {}
   commonConfiguration: |-
@@ -832,7 +832,7 @@ redis:
     redis:
       password: ""
     security:
-      allowInsecureImages: false
+      allowInsecureImages: true
     storageClass: ""
   image:
     debug: false
