@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s 'https://hub.docker.com/v2/repositories/__TRACKED_VAR__/tags/?page_size=20&ordering=last_updated')",
+      "Bash(curl -sI \"https://hub.docker.com/v2/repositories/bitnami/redis/tags/?page_size=5\")",
+      "Bash(curl -s \"https://hub.docker.com/v2/repositories/bitnami/redis/tags/?page_size=5\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s 'https://hub.docker.com/v2/repositories/__TRACKED_VAR__/tags/?page_size=50&ordering=last_updated')",
+      "Bash(curl -s \"https://hub.docker.com/v2/repositories/bitnami/redis/tags/?page_size=50&ordering=last_updated\")",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s \"https://hub.docker.com/v2/repositories/bitnami/redis/tags/?page_size=100&page=2&ordering=last_updated\")",
+      "Bash(curl -s \"https://hub.docker.com/v2/repositories/bitnami/redis/tags/?page_size=100\")",
+      "Bash(docker --version)",
+      "Bash(docker pull *)",
+      "Bash(docker buildx *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
